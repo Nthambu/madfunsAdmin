@@ -8,7 +8,7 @@ import { environment } from '../environments/environment';
   providedIn: 'root',
 })
 export class EventsService {
-   private baseUrl: string=environment.production ? 'https://madfunsbackend-production.up.railway.app/' : 'http://localhost:3000';
+   private baseUrl: string=environment.production ? 'https://madfunsbackend-production.up.railway.app' : 'http://localhost:3000';
 
  
  // private readonly baseUrl = environment.baseUrl;
