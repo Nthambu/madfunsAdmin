@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/services/events-service.spec.ts"],
+  "sourcesContent": ["import { provideZonelessChangeDetection } from '@angular/core';\r\nimport { TestBed } from '@angular/core/testing';\r\nimport { provideHttpClient } from '@angular/common/http';\r\nimport { provideHttpClientTesting } from '@angular/common/http/testing';\r\n\r\nimport { EventsService } from './events-service';\r\n\r\ndescribe('EventsService', () => {\r\n  let service: EventsService;\r\n\r\n  beforeEach(() => {\r\n    TestBed.configureTestingModule({\r\n      providers: [\r\n        provideZonelessChangeDetection(),\r\n        provideHttpClient(),\r\n        provideHttpClientTesting(),\r\n      ]\r\n    });\r\n    service = TestBed.inject(EventsService);\r\n  });\r\n\r\n  it('should be created', () => {\r\n    expect(service).toBeTruthy();\r\n  });\r\n});\r\n"],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;AAAA;AACA;AACA;AACAA;AAEA;AAEA,SAAS,iBAAiB,MAAK;AAC7B,MAAI;AAEJ,aAAW,MAAK;AACd,YAAQ,uBAAuB;MAC7B,WAAW;QACT,+BAA8B;QAC9B,kBAAiB;QACjB,yBAAwB;;KAE3B;AACD,cAAU,QAAQ,OAAO,aAAa;EACxC,CAAC;AAED,KAAG,qBAAqB,MAAK;AAC3B,WAAO,OAAO,EAAE,WAAU;EAC5B,CAAC;AACH,CAAC;",
+  "names": ["init_testing"]
+}

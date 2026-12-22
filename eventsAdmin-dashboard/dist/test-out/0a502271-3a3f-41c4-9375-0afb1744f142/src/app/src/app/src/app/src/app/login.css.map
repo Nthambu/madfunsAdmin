@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/login/login.css"],
+  "sourcesContent": ["\r\n.login-screen {\r\n  background: #f8fafc;\r\n}\r\n\r\n@media screen and (min-width: 768px) {\r\n  .login-screen {\r\n    min-height: 100vh;\r\n  }\r\n}"],
+  "mappings": ";AACA,CAAC;AACC,cAAY;AACd;AAEA,OAAO,YAAW,WAAY;AAC5B,GALD;AAMG,gBAAY;AACd;AACF;",
+  "names": []
+}

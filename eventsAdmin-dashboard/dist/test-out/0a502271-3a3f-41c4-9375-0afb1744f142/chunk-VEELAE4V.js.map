@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/environments/environment.ts"],
+  "sourcesContent": ["export const environment = {\r\n  production: false,\r\n  // baseUrl: 'https://madfuns-backend.onrender.com',\r\n  baseUrl: 'http://localhost:3000',\r\n  primengLicence:'eyJpZCI6Ijg5YTRlZjI4LWEzMGYtNDNjNi1hYzJiLTdkN2E4ZjNlN2U5MSIsInByb2R1Y3QiOiJwcmltZXVpIiwidGllciI6ImNvbW11bml0eSIsInR5cGUiOiJkZXYiLCJpYXQiOjE3OTU4NzMzNzYsImV4cCI6MTgyNzQwOTM3Nn0.CizjPEt2Mm7aBvCqQ88Cy0zhfTZPgXCmE8T6_kkZN5p2rjms0nNCNKrdo-PZ9C6yC_57rv0SRZxgIIjxD5mQBg',\r\n  cloudinary: {\r\n    cloudName: 'gdlvxwfi',\r\n    uploadPreset: 'eventimages'\r\n  }\r\n}"],
+  "mappings": ";;;;;AAAA,IAAa;AAAb;;;AAAO,IAAM,cAAc;MACzB,YAAY;;MAEZ,SAAS;MACT,gBAAe;MACf,YAAY;QACV,WAAW;QACX,cAAc;;;;;",
+  "names": []
+}
